@@ -49,3 +49,16 @@ python3 -m unittest discover -v       # 全量测试
 **保存价值**：坤元把「万物资生」落为可验证的资生谱系结构——万物有源、化生有据、谱系可溯、篡改现形。它是太玄数理谱中「生成与传承」一环：太素管成分、太玄管数理、太乙管恒等，坤元管「从哪里来」；任何需要数据血缘、派生链审计、来源可信的场景都可复用。
 
 **利用方案**：①数据血缘审计——把坤元的种/物/谱系结构套在数据集派生链上，来源可回溯、篡改可现形；②算子谱系管理——太玄谱系 17 仓的派生关系本身可用 KunYuanGenesis 建档；③作为评测招数库的「资生无据/循环无始」考题来源，反哺智能体评测。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
